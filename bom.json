@@ -1,0 +1,41 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-16T23:30:00Z",
+    "component": {
+      "type": "application",
+      "name": "wm-bfsg-compliance-dashboard",
+      "version": "1.2.6",
+      "description": "Builds the German accessibility statement from the operator's settings (shortcode & block) and runs three pattern checks on stored content of up to 20 pages.",
+      "supplier": {
+        "name": "Arnold Wender",
+        "url": [
+          "https://arnoldwender.com"
+        ],
+        "contact": [
+          {
+            "name": "Arnold Wender",
+            "email": "mail@arnoldwender.com"
+          }
+        ]
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:wordpress/wm-bfsg-compliance-dashboard@1.2.6",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2f7a4ad5b831997a75d53bd4c4a49825539cc70c556d6dd1a8bf4a1d11f5e184"
+        }
+      ]
+    }
+  },
+  "components": []
+}
